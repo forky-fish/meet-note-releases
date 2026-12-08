@@ -9,3 +9,11 @@ the Purple suite. The source code lives in a private repository.
 - **Unsigned.** Windows SmartScreen and macOS Gatekeeper will warn.
 - Every release lists `SHA256SUMS` for its assets.
 - Feedback and bug reports: open an issue in this repository.
+
+## Download und Fehlermeldungen / Downloads and issues
+
+Download und öffentliche Fehlermeldungen (Issues) laufen über GitHub (GitHub, Inc., USA, ein Unternehmen von Microsoft); dafür gelten die Bedingungen und die Datenschutzerklärung von GitHub. Issues sind öffentlich – schreib dort keine persönlichen Daten hinein. Lieber privat? Schreib an info@purplesuite.eu.
+
+*Downloads and public issues run through GitHub (GitHub, Inc., USA, a Microsoft company) under GitHub's terms and privacy statement. Issues are public; do not post personal data there. For private feedback write to info@purplesuite.eu.*
+
+Licence / Lizenz: [`LICENSE.md`](LICENSE.md) (all rights reserved / alle Rechte vorbehalten).
